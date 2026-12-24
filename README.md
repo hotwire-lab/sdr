@@ -30,7 +30,7 @@ Turn a **Seeed Studio XIAO ESP32-S3** or **XIAO ESP32-C6** into a real-time **1.
 ## Features
 
 - **Unified HotWire Shell (`hotwire-core`):**
-  - Top toolbar with instant **Logic / Scope / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v2.1.1+`), swipeable mobile **BottomSheet** Web Flasher, and Web Serial (Desktop) / WebUSB (Android) auto-reconnect.
+  - Top toolbar with instant **Logic / Scope / Bench / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v2.1.1+`), swipeable mobile **BottomSheet** Web Flasher, and Web Serial (Desktop) / WebUSB (Android) auto-reconnect.
 - **1.84–2.79 GHz Wideband RF Receiver (`RF Dump Engine`):**
   - Direct baseband I/Q capture via internal SRAM (`0x3FCD0000` on ESP32-S3, `0x40840000` on ESP32-C6).
   - Continuous RFPLL tuning (`2210–2790 MHz` direct VCO, plus `1842–2209 MHz` via `5/6` LO divider in I2C block `0x63` on S3 / `0x62` on C6).
